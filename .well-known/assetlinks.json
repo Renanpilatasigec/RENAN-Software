@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.cybernetrenan.renansoftware",
+        "sha256_cert_fingerprints": ["06:9E:ED:02:A2:38:92:32:BB:BD:E0:0E:1B:05:8A:69:F8:34:64:74:0E:36:6A:F1:64:3F:C1:60:CA:60:B2:BE"]
+      }
+    }]
